@@ -267,7 +267,3 @@ go test -cover .
   - `github.com/spf13/cobra` - 命令行解析
   - `github.com/fatih/color` - 彩色输出
   - `github.com/olekukonko/tablewriter` - 表格输出
-
-## 许可证
-
-MIT License
